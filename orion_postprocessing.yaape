@@ -1,0 +1,23 @@
+
+n
+appsinkc
+appsinkappsinkO
+capsG
+Eaudio/x-raw, format=F32LE, layout=interleaved, rate=48000, channels=6
+×
+	huba_bubaÉ
+audioconvertaudioconvertª
+
+mix-matrix›
+˜<<(float)1.0, (float)0.0>,<(float)0.0, (float)1.0>,<(float)1.0, (float)0.0>,<(float)0.0, (float)1.0>,<(float)1.0, (float)0.0>, <(float)0.0, (float)1.0>>
+k
+appsrca
+appsrcappsrcO
+capsG
+Eaudio/x-raw, format=F32LE, layout=interleaved, rate=48000, channels=2"
+
+appsrcsrc
+	huba_bubasink#
+
+	huba_bubasrc
+appsinksink
